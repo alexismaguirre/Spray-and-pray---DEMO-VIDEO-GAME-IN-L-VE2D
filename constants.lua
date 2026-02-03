@@ -1,0 +1,26 @@
+-- constants.lua
+local M = {}
+
+M.TITLE_FONT_PATH = "assets/DejaVuSans.ttf"
+M.OPTION_FONT_PATH = "assets/DejaVuSans.ttf"
+M.MUSIC_PATH = "songs/hero.mp3"
+M.UNLOCK_SOUND_PATH = "songs/unlock.ogg"
+M.SELECT_SOUND_PATH = "songs/select.ogg"
+M.PLAYER_SPRITE_PATH = "assets/player.png"
+
+M.INITIAL_MUSIC_VOLUME = 1
+M.MUSIC_FADE_OUT_SPEED = 1.5
+
+M.BLINK_DURATION = 0.6
+
+M.BACKSPACE_INITIAL_DELAY = 0.5
+M.BACKSPACE_REPEAT_RATE = 0.05
+
+M.UNLOCK_MESSAGE_DURATION = 10
+M.UNLOCK_MESSAGE_SPEED = 300
+M.UNLOCK_MESSAGE_OFFSET_Y = 150
+
+M.SEED_MAX_NUMBER = 87
+M.SEED_LENGTH = 87
+
+return M
